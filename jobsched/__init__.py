@@ -1,0 +1,41 @@
+"""本地作业调度实验包：任务依赖、等待关系与优先级继承。"""
+
+from .engine import (
+    ACTIVE_STATES,
+    BLOCKED,
+    CANCELLED,
+    DONE,
+    PENDING,
+    RUNNING,
+    TERMINAL_STATES,
+    AlreadyWaitingError,
+    CycleError,
+    DependencyError,
+    DuplicateTaskError,
+    Event,
+    Scheduler,
+    SchedulerError,
+    StateError,
+    Task,
+    UnknownTaskError,
+)
+
+__all__ = [
+    "ACTIVE_STATES",
+    "BLOCKED",
+    "CANCELLED",
+    "DONE",
+    "PENDING",
+    "RUNNING",
+    "TERMINAL_STATES",
+    "AlreadyWaitingError",
+    "CycleError",
+    "DependencyError",
+    "DuplicateTaskError",
+    "Event",
+    "Scheduler",
+    "SchedulerError",
+    "StateError",
+    "Task",
+    "UnknownTaskError",
+]
